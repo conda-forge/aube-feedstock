@@ -1,5 +1,5 @@
 context:
-  version: "2.11.2"
+  version: "2.11.3"
 
 package:
   name: aube
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jdx/aube/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0b4678a40fb346d347b8dc651c67f6c625b6d54adade1e38559fcf055ba8e6c3
+  sha256: b67877f478221b8dcb253f80d88d0cf6d58032a4db8dea4fc76faa05606a396b
 
 build:
   number: 0
